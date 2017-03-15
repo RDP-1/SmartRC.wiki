@@ -14,7 +14,7 @@ Non-controllable (mostly input) components:
 * [MQ-7](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf) - Carbon Monoxide Sensor
 
 ![SmartRC Overview](http://projects.exler.info/images/SmartRCOverview.jpg)
-This image shows the SmartRC with most of it's components labeled. (I forgot the LDR).
+This image shows the example device with most of it's components labeled. (I forgot the LDR).
 
 ![SmartRC Example](http://projects.exler.info/images/SmartRC.jpg)
 This image shows the example described above, but lacking all inputs except for the DHT11.
