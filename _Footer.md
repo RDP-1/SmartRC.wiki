@@ -1,1 +1,1 @@
-SmartRC - Developed by RDP1
+SmartRC - Developed by RDP-1
