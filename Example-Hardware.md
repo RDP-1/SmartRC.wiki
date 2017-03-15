@@ -1,4 +1,4 @@
-# Example Hardware - _FPV RC Car with Pan/Tilt Camera and LEDs_
+# _FPV RC Car with Pan/Tilt Camera and LEDs_
 ***
 The hardware implemented for this project is comprised of an FPV RC car, which includes these controllable (mostly output) components:
 * Camera mount with servo motors attached for pan and tilt.
