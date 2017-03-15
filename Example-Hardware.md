@@ -16,5 +16,5 @@ Non-controllable (mostly input) components:
 ![SmartRC Overview](http://projects.exler.info/images/SmartRCOverview.jpg)
 This image shows a messy prototype of the example device with most of it's components labeled. (I forgot the LDR).
 
-![SmartRC Example](http://projects.exler.info/images/SmartRC.jpg)
+![SmartRC Example](http://projects.exler.info/images/FinalSmartRC.jpg)
 This image shows the final revision of the example described above, but lacking all inputs except for the DHT11.
