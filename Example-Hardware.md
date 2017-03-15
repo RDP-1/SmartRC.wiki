@@ -1,1 +1,18 @@
-Example Hardware
+# Example Hardware - _FPV RC Car with Pan/Tilt Camera and LEDs_
+***
+The hardware implemented for this project is comprised of an FPV RC car, which includes these controllable (mostly output) components:
+* Camera mount with servo motors attached for pan and tilt.
+* A driving motor with forwards and backwards movement. (Controlled by a [L298N H-Bridge](https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf))
+* A steering motor with left and right movement. (Also Controlled by a [L298N H-Bridge](https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf))
+* A custom made array of 30 white LEDs to aide the camera's vision.
+* A Raspberry Pi running [CCTV software](https://packages.debian.org/jessie/video/motion) which can be remotely rebooted.
+* An [RT5370 USB WiFi](https://wikidevi.com/wiki/Ralink_RT5370_Reference_Design) dongle in an Access Point configuration.
+
+Non-controllable (mostly input) components:
+* Generic LDR - Light Dependent Resistor used as a light meter.
+* [DHT11](https://akizukidenshi.com/download/ds/aosong/DHT11.pdf) - Hygrometer and Thermometer
+* [MQ-7](https://www.sparkfun.com/datasheets/Sensors/Biometric/MQ-7.pdf) - Carbon Monoxide Sensor
+
+
+![SmartRC Example](http://projects.exler.info/images/SmartRC.jpg)
+This image shows the example described above, but lacking all inputs except for the DHT11.
